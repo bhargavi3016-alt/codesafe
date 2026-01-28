@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code SAFE - Learning Safety Through Play</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Alfa+Slab+One&family=Chonburi&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="logo-purple">Code</span><span class="logo-green">SAFE</span>
+            </div>
+            <a href="#get-game" class="btn btn-green">Get the Game</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container hero-content">
+            <div class="hero-text-wrapper reveal">
+                <span class="badge">Designed for curious minds aged 7–14</span>
+                <h1>Code SAFE — Learning Safety Through Play</h1>
+                <p>A screen-free card game that helps children recognize risk, think clearly, and make safer choices in
+                    everyday situations.</p>
+                <div class="hero-buttons">
+                    <a href="#get-game" class="btn btn-purple">Explore the Game</a>
+                    <a href="#how-it-works" class="btn btn-outline">See How It Works</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <div class="hero-blob"></div>
+                <div class="hero-animation-wrapper">
+                    <!-- Cards are positioned behind the box initially for animation -->
+                    <img src="assets/images/cards-fan.png" alt="Code SAFE Cards" class="hero-cards" id="hero-cards">
+                    <img src="assets/images/box.png" alt="Code SAFE Game Box" class="hero-box" id="hero-box">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Emoji Strip -->
+    <section class="emoji-strip reveal">
+        <div class="marquee-container">
+            <div class="marquee-content">
+                <div class="emoji-box bg-green-light">😖</div>
+                <div class="emoji-box bg-blue-dark">😓</div>
+                <div class="emoji-box bg-orange">😡</div>
+                <div class="emoji-box bg-purple">😄</div>
+                <div class="emoji-box bg-teal">😐</div>
+                <div class="emoji-box bg-pink">😐</div>
+                <div class="emoji-box bg-yellow">😧</div>
+                <div class="emoji-box bg-magenta">😫</div>
+                <!-- Duplicates for seamless loop -->
+                <div class="emoji-box bg-green-light">😖</div>
+                <div class="emoji-box bg-blue-dark">😓</div>
+                <div class="emoji-box bg-orange">😡</div>
+                <div class="emoji-box bg-purple">😄</div>
+                <div class="emoji-box bg-teal">😐</div>
+                <div class="emoji-box bg-pink">😐</div>
+                <div class="emoji-box bg-yellow">😧</div>
+                <div class="emoji-box bg-magenta">😫</div>
+            </div>
+            <!-- Second set for seamless scrolling -->
+            <div class="marquee-content" aria-hidden="true">
+                <div class="emoji-box bg-green-light">😖</div>
+                <div class="emoji-box bg-blue-dark">😓</div>
+                <div class="emoji-box bg-orange">😡</div>
+                <div class="emoji-box bg-purple">😄</div>
+                <div class="emoji-box bg-teal">😐</div>
+                <div class="emoji-box bg-pink">😐</div>
+                <div class="emoji-box bg-yellow">😧</div>
+                <div class="emoji-box bg-magenta">😫</div>
+                <div class="emoji-box bg-green-light">😖</div>
+                <div class="emoji-box bg-blue-dark">😓</div>
+                <div class="emoji-box bg-orange">😡</div>
+                <div class="emoji-box bg-purple">😄</div>
+                <div class="emoji-box bg-teal">😐</div>
+                <div class="emoji-box bg-pink">😐</div>
+                <div class="emoji-box bg-yellow">😧</div>
+                <div class="emoji-box bg-magenta">😫</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section reveal">
+        <div class="container stats-grid">
+            <div class="stat-item">
+                <span class="stat-number color-pink">100+</span>
+                <span class="stat-label">Scenarios</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number color-pink">5</span>
+                <span class="stat-label">Safety Themes</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number color-pink">∞</span>
+                <span class="stat-label">Learning Through Play</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Who Is It For -->
+    <section class="section who-is-it-for">
+        <div class="container">
+            <h2 class="section-title reveal">Who Is It For?</h2>
+            <p class="section-subtitle reveal delay-100">Perfect for anyone who cares about child safety.</p>
+
+            <div class="cards-grid">
+                <!-- Card 1 -->
+                <div class="card card-yellow reveal delay-100">
+                    <div class="card-icon">👶</div>
+                    <h3>Children</h3>
+                    <p>Ages 7–14 · Learn through play</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="card card-pink reveal delay-200">
+                    <div class="card-icon">🏠</div>
+                    <h3>Parents</h3>
+                    <p>Build awareness at home</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="card card-blue reveal delay-300">
+                    <div class="card-icon">🎓</div>
+                    <h3>Teachers & Schools</h3>
+                    <p>Classroom-ready activities</p>
+                </div>
+                <!-- Card 4 -->
+                <div class="card card-green reveal delay-400">
+                    <div class="card-icon">🩺</div>
+                    <h3>Counselors & Groups</h3>
+                    <p>Guided discussions and sessions</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Code SAFE -->
+    <section class="section why-code-safe">
+        <div class="container">
+            <h2 class="section-title reveal">Why Code SAFE?</h2>
+            <p class="section-subtitle reveal delay-100">Educational, engaging, and essential.</p>
+
+            <div class="features-grid">
+                <div class="feature-card bg-blue-light reveal delay-100">
+                    <div class="feature-icon bg-blue">🧠</div>
+                    <h3>Builds Critical Thinking</h3>
+                    <p>Encourages children to analyze situations, weigh consequences, and make informed decisions.</p>
+                </div>
+                <div class="feature-card bg-green-light reveal delay-200">
+                    <div class="feature-icon bg-green">🛡️</div>
+                    <h3>Safe Decision-Making</h3>
+                    <p>Teaches children to identify risks and choose protective actions calmly.</p>
+                </div>
+                <div class="feature-card bg-purple-light reveal delay-300">
+                    <div class="feature-icon bg-purple">👥</div>
+                    <h3>Perfect for Groups</h3>
+                    <p>Ideal for classrooms, families, and group learning environments.</p>
+                </div>
+                <div class="feature-card bg-pink-light reveal delay-400">
+                    <div class="feature-icon bg-pink">🚫</div>
+                    <h3>Screen-Free Learning</h3>
+                    <p>No apps, no screens — just meaningful interaction and conversation.</p>
+                </div>
+                <div class="feature-card bg-yellow-light reveal delay-500">
+                    <div class="feature-icon bg-yellow">💬</div>
+                    <h3>Guided Discussion</h3>
+                    <p>Created to spark thoughtful conversations between children and adults.</p>
+                </div>
+                <div class="feature-card bg-orange-light reveal delay-600">
+                    <div class="feature-icon bg-orange">🌍</div>
+                    <h3>Real-World Scenarios</h3>
+                    <p>Every card reflects situations children may actually face in daily life.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How the Game Works -->
+    <section id="how-it-works" class="section how-it-works">
+        <div class="container">
+            <h2 class="section-title reveal">How the Game Works</h2>
+
+            <div class="steps-grid">
+                <div class="step-item reveal delay-100">
+                    <div class="step-icon bg-yellow">🃏</div>
+                    <h3>Pick a Card</h3>
+                    <p>Each color represents a different safety theme.</p>
+                </div>
+                <div class="step-item reveal delay-200">
+                    <div class="step-icon bg-green">📖</div>
+                    <h3>Read the Scenario</h3>
+                    <p>Real-life situations children may encounter.</p>
+                </div>
+                <div class="step-item reveal delay-300">
+                    <div class="step-icon bg-blue">💭</div>
+                    <h3>Think & Decide</h3>
+                    <p>Discuss what feels safe, unsafe, or uncertain.</p>
+                </div>
+                <div class="step-item reveal delay-400">
+                    <div class="step-icon bg-purple">☀️</div>
+                    <h3>Learn Together</h3>
+                    <p>Reflect, talk, and grow confidence together.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Visuals -->
+    <section class="section product-visuals-section">
+        <div class="container product-visuals reveal">
+            <div class="visual-item">
+                <img src="assets/images/gameplay-kids.jpg" alt="Children playing Code SAFE"
+                    class="visual-img img-circle">
+            </div>
+            <div class="visual-item center-item">
+                <img src="assets/images/full-set.jpg" alt="Code SAFE Box and Cards" class="visual-img img-box">
+            </div>
+            <div class="visual-item">
+                <img src="assets/images/parent-child.jpg" alt="Parent and child discussing"
+                    class="visual-img img-circle">
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="section reviews-section">
+        <div class="container">
+            <h2 class="section-title reveal">What Parents & Educators Say</h2>
+            <div class="reviews-grid">
+                <div class="review-card reveal delay-100">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <h3>“It starts conversations we never knew how to begin.”</h3>
+                    <p>My 9-year-old now talks through situations instead of reacting instantly. Code SAFE doesn’t scare
+                        kids — it helps them think. We play it together, and the discussions are the real win.</p>
+                    <div class="review-author">— Parent of a 9-year-old</div>
+                </div>
+                <div class="review-card reveal delay-200">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <h3>“Perfect balance between fun and learning.”</h3>
+                    <p>The cards feel like a game, not a lesson. Children stay engaged, and the color-coding makes it
+                        easy for them to understand different types of situations without memorizing rules.</p>
+                    <div class="review-author">— Primary School Teacher</div>
+                </div>
+                <div class="review-card reveal delay-300">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <h3>“Screen-free, thoughtful, and genuinely useful.”</h3>
+                    <p>In a world full of apps, Code SAFE stands out. It’s simple, well designed, and encourages
+                        awareness without fear. I recommend it to other parents all the time.</p>
+                    <div class="review-author">— Parent & Caregiver</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="get-game" class="main-footer">
+        <div class="container footer-content reveal">
+            <h2>Helping Children Learn Safety Without Fear</h2>
+            <p>Code SAFE turns everyday situations into moments of understanding, confidence, and care.</p>
+            <a href="#" class="btn btn-white">Get Code SAFE</a>
+        </div>
+        <div class="footer-bottom">
+            <div class="container bottom-bar">
+                <span>Code SAFE</span>
+                <div class="footer-links">
+                    <a href="#">About</a>
+                    <a href="#">Contact</a>
+                    <a href="#">Terms</a>
+                    <a href="#">Privacy</a>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2024 Code SAFE. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                    }
+                });
+            }, observerOptions);
+
+            const elementsToReveal = document.querySelectorAll('.reveal');
+            elementsToReveal.forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+
+</html>
